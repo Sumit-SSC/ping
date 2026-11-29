@@ -13,7 +13,7 @@
     "time": 379,
     "timeDay": 216,
     "timeWeek": 209,
-    "timeMonth": 256,
+    "timeMonth": 257,
     "timeYear": 379,
     "dailyMinutesDown": {
       "2026-05-24": 88,
@@ -26,16 +26,16 @@
     "url": "http://www.colab.indevs.in",
     "icon": "https://i.ibb.co/k6GgHg8J/photo-2026-02-13-17-47-19.jpg",
     "slug": "personal-lab",
-    "status": "up",
-    "uptime": "95.49%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "95.49%",
+    "status": "down",
+    "uptime": "95.43%",
+    "uptimeDay": "79.02%",
+    "uptimeWeek": "97.00%",
+    "uptimeMonth": "99.31%",
+    "uptimeYear": "95.43%",
     "time": 928,
     "timeDay": 4439,
     "timeWeek": 3464,
-    "timeMonth": 2393,
+    "timeMonth": 2397,
     "timeYear": 928,
     "dailyMinutesDown": {
       "2026-05-13": 425,
@@ -53,7 +53,9 @@
       "2026-05-28": 1440,
       "2026-05-27": 4,
       "2026-06-11": 885,
-      "2026-06-12": 831
+      "2026-06-12": 831,
+      "2026-11-29": 143,
+      "2026-11-28": 159
     }
   },
   {
@@ -61,22 +63,24 @@
     "url": "https://www.sumit.indevs.in",
     "icon": "https://i.ibb.co/yF29Pd46/icon.png",
     "slug": "portfolio-website",
-    "status": "up",
-    "uptime": "99.60%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.60%",
+    "status": "down",
+    "uptime": "99.53%",
+    "uptimeDay": "79.13%",
+    "uptimeWeek": "97.02%",
+    "uptimeMonth": "99.31%",
+    "uptimeYear": "99.53%",
     "time": 969,
     "timeDay": 597,
     "timeWeek": 2268,
-    "timeMonth": 2048,
+    "timeMonth": 2002,
     "timeYear": 969,
     "dailyMinutesDown": {
       "2026-05-07": 98,
       "2026-05-13": 424,
       "2026-06-08": 724,
-      "2026-06-07": 546
+      "2026-06-07": 546,
+      "2026-11-29": 143,
+      "2026-11-28": 157
     }
   },
   {
@@ -93,7 +97,7 @@
     "time": 99,
     "timeDay": 124,
     "timeWeek": 146,
-    "timeMonth": 106,
+    "timeMonth": 107,
     "timeYear": 99,
     "dailyMinutesDown": {
       "2026-08-08": 28,
@@ -117,7 +121,7 @@
     "time": 209,
     "timeDay": 186,
     "timeWeek": 172,
-    "timeMonth": 237,
+    "timeMonth": 244,
     "timeYear": 209,
     "dailyMinutesDown": {}
   }
