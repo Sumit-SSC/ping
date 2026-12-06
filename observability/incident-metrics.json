@@ -44,7 +44,7 @@
     "weekly": 1,
     "flaps": 1,
     "downtime": 5908,
-    "mttr": 5908,
+    "mttr": 4933,
     "last_down": 1796298474
   },
   "debug-test": {
